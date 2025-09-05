@@ -1,0 +1,8 @@
+simclr
+torchaudio-augmentations
+torch==2.5.1
+torchaudio
+pytorch-lightning
+soundfile
+sklearn
+matplotlib
